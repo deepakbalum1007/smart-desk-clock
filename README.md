@@ -19,6 +19,12 @@ The firmware is written for an ESP32 Dev Module and is organized around a small 
 
 The attached photographs show an early breadboard prototype. Wiring and component placement may change as the design develops.
 
+### Prototype photos
+
+![Front view of the breadboard clock prototype](images/prototype-front.jpeg)
+
+![Top view of the breadboard clock prototype](images/prototype-top.jpeg)
+
 ## Hardware
 
 The source comments identify this pin map:
